@@ -65,8 +65,8 @@ const Navbar = () => {
     },
   };
 
-  const bgClass = theme === "dark" 
-    ? (isScrolled ? "py-3 bg-brand-dark/90 backdrop-blur-md shadow-md" : "py-5") 
+  const bgClass = theme === "dark"
+    ? (isScrolled ? "py-3 bg-brand-dark/90 backdrop-blur-md shadow-md" : "py-5")
     : (isScrolled ? "py-3 bg-white/90 backdrop-blur-md shadow-md" : "py-5");
 
   return (
@@ -85,7 +85,7 @@ const Navbar = () => {
               animate={{ opacity: 1, x: 0 }}
               transition={{ delay: 0.2, duration: 0.5 }}
             >
-              Tan Wei Ling
+              Tai Tran
             </motion.span>
           </NavLink>
 
@@ -138,8 +138,7 @@ const Navbar = () => {
                   key={link.name}
                   to={link.path}
                   className={({ isActive }) =>
-                    `text-lg font-medium py-2 border-b border-muted/20 ${
-                      isActive ? "text-brand-purple" : "text-foreground"
+                    `text-lg font-medium py-2 border-b border-muted/20 ${isActive ? "text-brand-purple" : "text-foreground"
                     }`
                   }
                 >

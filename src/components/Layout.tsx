@@ -27,7 +27,7 @@ export const Layout = ({ children }: LayoutProps) => {
       <div className="fixed inset-0 z-0">
         <ParticleBackground />
       </div>
-      
+
       <Navbar />
       <main className="flex-grow relative z-10">
         {loading ? (
@@ -60,12 +60,12 @@ export const Layout = ({ children }: LayoutProps) => {
           </AnimatePresence>
         )}
       </main>
-      
+
       <footer className="w-full py-8 border-t border-muted relative z-10 backdrop-blur-md bg-black/20">
         <div className="container mx-auto px-4 md:px-6">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="mb-6 md:mb-0">
-              <div className="text-2xl font-bold text-brand-purple mb-2">Tan.</div>
+              <div className="text-2xl font-bold text-brand-purple mb-2">Tai.</div>
               <p className="text-muted-foreground text-sm max-w-md">
                 Let’s build something remarkable together.
               </p>
@@ -119,7 +119,7 @@ export const Layout = ({ children }: LayoutProps) => {
             </div>
           </div>
           <div className="text-muted-foreground text-sm text-center mt-8">
-            © {new Date().getFullYear()} Tan Wei Ling. All rights reserved.
+            © {new Date().getFullYear()} Tai Tran. All rights reserved.
           </div>
         </div>
       </footer>

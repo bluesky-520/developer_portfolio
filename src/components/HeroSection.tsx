@@ -28,13 +28,13 @@ const HeroSection = () => {
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
       {/* Particle Background */}
       <ParticleBackground />
-      
+
       {/* Floating Elements */}
       <FloatingElements />
 
       {/* Enhanced Background animated elements */}
       <div className="absolute inset-0 overflow-hidden">
-        <motion.div 
+        <motion.div
           className="absolute -top-20 -right-20 w-72 h-72 bg-teal-500/20 rounded-full filter blur-3xl opacity-30"
           animate={{
             scale: [1, 1.2, 1],
@@ -46,7 +46,7 @@ const HeroSection = () => {
             ease: "linear"
           }}
         />
-        <motion.div 
+        <motion.div
           className="absolute top-1/3 -left-20 w-72 h-72 bg-amber-500/20 rounded-full filter blur-3xl opacity-30"
           animate={{
             scale: [1.2, 1, 1.2],
@@ -59,7 +59,7 @@ const HeroSection = () => {
             delay: 2
           }}
         />
-        <motion.div 
+        <motion.div
           className="absolute -bottom-20 left-1/2 transform -translate-x-1/2 w-72 h-72 bg-rose-500/20 rounded-full filter blur-3xl opacity-30"
           animate={{
             scale: [1, 1.3, 1],
@@ -73,17 +73,17 @@ const HeroSection = () => {
           }}
         />
       </div>
-      
+
       <div className="container mx-auto px-4 z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div>
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
               className="mb-4"
             >
-              <motion.span 
+              <motion.span
                 className="inline-block py-1 px-3 rounded-full text-xs font-medium bg-teal-500/10 text-teal-400 mb-4"
                 animate={{
                   boxShadow: [
@@ -99,15 +99,15 @@ const HeroSection = () => {
                 Welcome to my portfolio
               </motion.span>
             </motion.div>
-            
-            <motion.h1 
+
+            <motion.h1
               className="text-5xl md:text-6xl font-bold mb-4"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.2 }}
             >
               <span className="block">Hi, I'm </span>
-              <motion.span 
+              <motion.span
                 className="bg-clip-text text-transparent bg-gradient-to-r from-teal-400 to-amber-400"
                 animate={{
                   backgroundPosition: ["0% 50%", "100% 50%", "0% 50%"],
@@ -121,23 +121,23 @@ const HeroSection = () => {
                   backgroundSize: "200% 200%"
                 }}
               >
-                Tan Wei Ling
+                Tai Tran
               </motion.span>
             </motion.h1>
-            
-            <motion.div 
+
+            <motion.div
               className="h-12 mb-6"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.3 }}
             >
-              <AnimatedText 
-                text={phrases[index]} 
+              <AnimatedText
+                text={phrases[index]}
                 className="text-2xl md:text-3xl font-medium text-muted-foreground"
               />
             </motion.div>
-            
-            <motion.p 
+
+            <motion.p
               className="text-lg text-muted-foreground mb-8 max-w-lg"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -145,16 +145,16 @@ const HeroSection = () => {
             >
               Versatile developer with 7+ years of experience building high-performance frontend applications and AI-powered automation systems. Specialized in React, Next.js, GSAP, WebGL/Three.js to create immersive, animation-rich, and SEO-optimized web experiences. Proven track record in delivering interactive dashboards, 3D configurators, and WordPress solutions while ensuring Core Web Vitals and accessibility compliance.
             </motion.p>
-            
-            <motion.div 
+
+            <motion.div
               className="flex flex-wrap gap-4"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.5 }}
             >
               <motion.div
-                whileHover={{ 
-                  scale: 1.05, 
+                whileHover={{
+                  scale: 1.05,
                   backgroundColor: "#7E69AB",
                   boxShadow: "0 0 20px rgba(20, 184, 166, 0.5)"
                 }}
@@ -165,10 +165,10 @@ const HeroSection = () => {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </motion.div>
-              
+
               <motion.div
-                whileHover={{ 
-                  scale: 1.05, 
+                whileHover={{
+                  scale: 1.05,
                   backgroundColor: "rgba(255, 255, 255, 0.1)",
                   boxShadow: "0 0 20px rgba(155, 135, 245, 0.3)"
                 }}
@@ -180,14 +180,14 @@ const HeroSection = () => {
               </motion.div>
             </motion.div>
           </div>
-          
-          <motion.div 
+
+          <motion.div
             className="relative hidden lg:block"
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5, delay: 0.6 }}
           >
-            <motion.div 
+            <motion.div
               className="relative w-full h-[500px] rounded-lg overflow-hidden glass-panel p-6"
               animate={{
                 boxShadow: [
@@ -204,65 +204,65 @@ const HeroSection = () => {
             >
               <div className="absolute inset-0 bg-gradient-to-br from-teal-500/20 to-transparent"></div>
               <div className="relative h-full w-full grid grid-cols-6 grid-rows-6 gap-4">
-                
+
                 {/* Skills grid */}
-                <SkillCard 
+                <SkillCard
                   icon={Code}
                   title="Python"
                   description="Expert level proficiency"
                   className="col-span-3 row-span-2"
                 />
-                
-                <SkillCard 
+
+                <SkillCard
                   icon={FileCode}
                   title="JavaScript"
                   description="Frontend & backend development"
                   className="col-span-3 row-span-2"
                 />
-                
-                <SkillCard 
+
+                <SkillCard
                   icon={Globe}
                   title="AI Agent"
                   description="Agent development"
                   className="col-span-2 row-span-2"
                 />
-                
-                <SkillCard 
+
+                <SkillCard
                   icon={Database}
                   title="PostgreSQL"
                   description="Database"
                   className="col-span-2 row-span-2"
                 />
-                
-                <SkillCard 
+
+                <SkillCard
                   icon={Terminal}
                   title="Django"
                   description="Backend development"
                   className="col-span-2 row-span-2"
                 />
-                
-                <SkillCard 
+
+                <SkillCard
                   icon={Server}
                   title="Node.js"
                   description="Backend development"
                   className="col-span-3 row-span-2"
                 />
-                
-                <SkillCard 
+
+                <SkillCard
                   icon={Tv}
                   title="UI/UX Design"
                   description="Interface design & prototyping"
                   className="col-span-3 row-span-2"
                 />
-                
-                <SkillCard 
+
+                <SkillCard
                   icon={GitBranch}
                   title="AI Automation"
                   description="Powerful automation development & deployment"
                   className="col-span-3 row-span-2"
                 />
-                
-                <SkillCard 
+
+                <SkillCard
                   icon={Code}
                   title="Next.js"
                   description="React framework"
@@ -273,21 +273,21 @@ const HeroSection = () => {
           </motion.div>
         </div>
       </div>
-      
+
       {/* Enhanced scroll indicator */}
-      <motion.div 
+      <motion.div
         className="absolute bottom-8 left-1/2 transform -translate-x-1/2"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ 
-          duration: 0.5, 
+        transition={{
+          duration: 0.5,
           delay: 1,
           repeat: Infinity,
           repeatType: "reverse",
           repeatDelay: 0.5
         }}
       >
-        <motion.div 
+        <motion.div
           className="w-6 h-10 border-2 border-muted-foreground rounded-full flex justify-center"
           animate={{
             borderColor: ["#94a3b8", "#14b8a6", "#94a3b8"],
@@ -298,14 +298,14 @@ const HeroSection = () => {
             ease: "easeInOut"
           }}
         >
-          <motion.div 
+          <motion.div
             className="w-1.5 h-1.5 bg-muted-foreground rounded-full mt-2"
-            animate={{ 
+            animate={{
               y: [0, 12, 0],
               backgroundColor: ["#94a3b8", "#14b8a6", "#94a3b8"],
             }}
-            transition={{ 
-              duration: 1.5, 
+            transition={{
+              duration: 1.5,
               repeat: Infinity,
               repeatType: "loop"
             }}
